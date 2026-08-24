@@ -1,0 +1,30 @@
+{
+  "http": {
+    "enabled": true,
+    "host": "0.0.0.0",
+    "port": 9101,
+    "path": "/print",
+    "token": ""
+  },
+  "ws": [
+    {
+      "url": "ws://127.0.0.1:8787/agent",
+      "reconnectMs": 3000,
+      "token": "change-me"
+    }
+  ],
+  "printer": {
+    "encoding": "GB18030",
+    "width": 48,
+    "paperDots": 576,
+    "vid": null,
+    "pid": null,
+    "hardwareInit": false,
+    "cutFeedDots": 200
+  },
+  "image": {
+    "tempDir": "./tmp",
+    "timeoutMs": 15000,
+    "maxBytes": 5242880
+  }
+}

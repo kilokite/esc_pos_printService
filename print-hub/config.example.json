@@ -1,0 +1,12 @@
+{
+  "host": "0.0.0.0",
+  "port": 8787,
+  "token": "change-me",
+  "agentToken": "change-me",
+  "printTimeoutMs": 60000,
+  "publicPrint": {
+    "enabled": true,
+    "windowMs": 60000,
+    "max": 10
+  }
+}

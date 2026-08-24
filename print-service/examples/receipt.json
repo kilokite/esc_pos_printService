@@ -1,0 +1,53 @@
+{
+  "id": "demo-shop-001",
+  "copies": 1,
+  "options": {
+    "encoding": "GB18030",
+    "width": 48,
+    "lineSpace": 28
+  },
+  "commands": [
+    { "op": "align", "value": "ct" },
+    { "op": "text", "text": "小票示例", "style": "b", "size": [1, 1] },
+    { "op": "text", "text": "网络打印服务", "size": [0, 0], "style": "normal" },
+    { "op": "feed", "n": 1 },
+    { "op": "line", "char": "-" },
+    {
+      "op": "tableCustom",
+      "columns": [
+        { "text": "商品名称", "align": "lt", "width": 0.5 },
+        { "text": "数量", "align": "rt", "width": 0.2 },
+        { "text": "金额", "align": "rt", "width": 0.3 }
+      ]
+    },
+    {
+      "op": "tableCustom",
+      "columns": [
+        { "text": "苹果", "align": "lt", "width": 0.5 },
+        { "text": "x2", "align": "rt", "width": 0.2 },
+        { "text": "¥12.00", "align": "rt", "width": 0.3 }
+      ]
+    },
+    {
+      "op": "tableCustom",
+      "columns": [
+        { "text": "香蕉", "align": "lt", "width": 0.5 },
+        { "text": "x1", "align": "rt", "width": 0.2 },
+        { "text": "¥5.00", "align": "rt", "width": 0.3 }
+      ]
+    },
+    { "op": "line" },
+    { "op": "text", "text": "合计: ¥17.00", "align": "rt", "style": "b" },
+    { "op": "feed", "n": 1 },
+    {
+      "op": "wrap",
+      "text": "谢谢惠顾，欢迎再次光临。本小票由 webhook / WebSocket 下发的 JSON 指令打印。",
+      "align": "ct"
+    },
+    { "op": "feed", "n": 1 },
+    { "op": "field", "label": "单号", "value": "demo-shop-001", "labelCols": 6 },
+    { "op": "qr", "data": "https://example.com/order/demo-shop-001", "mode": "raster", "align": "ct" },
+    { "op": "text", "text": "扫码查看订单", "align": "ct", "size": [0, 0] },
+    { "op": "cut", "partial": true }
+  ]
+}

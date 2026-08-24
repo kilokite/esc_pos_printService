@@ -1,0 +1,45 @@
+{
+  "id": "capability-check",
+  "options": { "encoding": "GB18030", "width": 32, "lineSpace": 28 },
+  "commands": [
+    { "op": "text", "text": "ESC/POS 能力对照", "align": "ct", "style": "b", "size": [1, 1] },
+    { "op": "line", "char": "=" },
+
+    { "op": "text", "text": "1. 字体 FONT", "style": "b", "size": [0, 0], "align": "lt" },
+    { "op": "text", "text": "Font A: ABCabc 0123 中文", "font": "a" },
+    { "op": "text", "text": "Font B: ABCabc 0123 中文", "font": "b" },
+    { "op": "text", "text": "Font C: ABCabc 0123 中文", "font": "c" },
+
+    { "op": "text", "text": "2. 样式 STYLE", "style": "b", "font": "a" },
+    { "op": "text", "text": "normal 普通", "style": "normal" },
+    { "op": "text", "text": "bold 加粗", "style": "b" },
+    { "op": "text", "text": "italic 斜体", "style": "i" },
+    { "op": "text", "text": "underline 下划线", "style": "u" },
+    { "op": "reverse", "on": true },
+    { "op": "text", "text": " 反白 REVERSE ", "style": "normal" },
+    { "op": "reverse", "on": false },
+
+    { "op": "text", "text": "3. 字号 SIZE", "style": "b" },
+    { "op": "text", "text": "size(0,0) 默认", "size": [0, 0] },
+    { "op": "text", "text": "size(1,1)", "size": [1, 1] },
+    { "op": "text", "text": "size(1,0) 仅宽", "size": [1, 0] },
+
+    { "op": "text", "text": "4. 对齐 ALIGN", "style": "b", "size": [0, 0] },
+    { "op": "text", "text": "左对齐 LEFT", "align": "lt" },
+    { "op": "text", "text": "居中 CENTER", "align": "ct" },
+    { "op": "text", "text": "右对齐 RIGHT", "align": "rt" },
+
+    { "op": "text", "text": "5. 条码 BARCODE", "align": "lt", "style": "b" },
+    { "op": "barcode", "data": "CODE128", "type": "CODE128", "width": 2, "height": 80, "position": "blw", "align": "ct" },
+
+    { "op": "text", "text": "6. 二维码 QR raster", "align": "lt", "style": "b" },
+    { "op": "qr", "data": "热敏打印机二维码测试", "mode": "raster", "align": "ct" },
+
+    { "op": "text", "text": "7. PDF417", "align": "lt", "style": "b" },
+    { "op": "pdf417", "data": "PDF417 demo", "align": "ct" },
+
+    { "op": "feed", "n": 1 },
+    { "op": "text", "text": "--- 对照结束 ---", "align": "ct" },
+    { "op": "cut", "partial": true }
+  ]
+}
